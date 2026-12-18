@@ -22,7 +22,7 @@ bind:
 
 
  application:
- replicas: 2
+ replicas: 4
  environment: dev
  app: pr-device
  container:
